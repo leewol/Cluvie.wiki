@@ -7,4 +7,4 @@
 
 - [06 02 (목) 오전 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team18/project-template/-/wikis/06/02-(%EB%AA%A9)-%EC%98%A4%EC%A0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
-- [06 03 (금) 오전 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team18/project-template/-/wikis/03-(%ED%86%A0)-%EC%98%A4%EC%A0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [06 03 (금) 오전 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team18/project-template/-/wikis/06/03-(%EA%B8%88)-%EC%98%A4%EC%A0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)
