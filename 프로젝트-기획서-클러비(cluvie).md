@@ -21,13 +21,13 @@
 - 영화에 관심 있는 사람들끼리 소통할 수 있는 서비스를 제공
 - 코로나가 완화되면서 대면 모임 활성화
 - 영화를 주제로 다양한 모임 형태 생성 가능
-- 관심 분야가 비슷한 사람끼리의 친목 도모, 영화 산업 활성화
+- 관심 분야가 비슷한 사람들끼리의 친목 도모, 영화 산업 활성화
 
 ##### 2. 사용된 인공지능 알고리즘 및 모델 과 기술스택
 - NER(개체명 인식): 검색 결과의 정확도 향상, 키워드 추출 및 인덱스 태깅
 - Korean Hate Speech Detection: 혐오글 탐지
 - 프론트엔드: React, Typescript, React-Query, EmotionJS
-- 백엔드: NestJS, NoSQL, Redis
+- 백엔드: NodeJS,MongoDB, Redis
 
 ##### 3. 웹 서비스의 최종적인 메인 기능과 서브 기능 설명
 - 메인 기능
@@ -56,7 +56,7 @@
        - 다이렉트 메시지
 
 ##### 4. 프로젝트 구성
-- 와이어프레임 (whimsical, figma 등 링크 삽입): [Figma](https://www.figma.com/file/jWzGPXLn2SEyc9Q4SlUmp0/Team18?node-id=0%3A1)
+- 와이어프레임 (whimsical, figma 등 링크 삽입): [Figma](https://www.figma.com/file/lBGeWRcJnkiAPIFfQIxaWM/3%EC%B0%A8%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0%3A1)
 - 스토리보드 및 유저 시나리오
 
 ##### 5. 프로젝트 평가 기준
