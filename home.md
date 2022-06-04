@@ -10,3 +10,9 @@
 - [06 03 (금) 오전 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team18/project-template/-/wikis/06/03-(%EA%B8%88)-%EC%98%A4%EC%A0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 - [06 04 (토) 오전 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team18/cluvie/-/wikis/06/04-(%ED%86%A0)-%EC%98%A4%EC%A0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+## 오피스 아워
+- [05 31 (화) 백엔드 오피스 아워]
+- [06 01 (화) 인공지능 오피스 아워]
+- [06 02 (화) 프론트엔드 오피스 아워]
+- [06 03 (화) 백엔드 오피스 아워]
