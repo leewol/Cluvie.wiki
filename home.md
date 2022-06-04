@@ -14,6 +14,6 @@
 
 ## 오피스 아워
 - [05 31 (화) 백엔드 오피스 아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team18/cluvie/-/wikis/05/31-(%ED%99%94)-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%98%A4%ED%94%BC%EC%8A%A4-%EC%95%84%EC%9B%8C)
-- [06 01 (화) 인공지능 오피스 아워]()
-- [06 02 (화) 프론트엔드 오피스 아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team18/cluvie/-/wikis/06-02-(%ED%99%94)-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%98%A4%ED%94%BC%EC%8A%A4-%EC%95%84%EC%9B%8C)
-- [06 03 (화) 백엔드 오피스 아워]()
+- [06 01 (화) 인공지능 오피스 아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team18/cluvie/-/wikis/06/01-(%EC%88%98)-%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EC%98%A4%ED%94%BC%EC%8A%A4-%EC%95%84%EC%9B%8C)
+- [06 02 (화) 프론트엔드 오피스 아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team18/cluvie/-/wikis/06/02-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%98%A4%ED%94%BC%EC%8A%A4-%EC%95%84%EC%9B%8C)
+- [06 03 (화) 백엔드 오피스 아워](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team18/cluvie/-/wikis/06/03-(%EA%B8%88)-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%98%A4%ED%94%BC%EC%8A%A4-%EC%95%84%EC%9B%8C)
