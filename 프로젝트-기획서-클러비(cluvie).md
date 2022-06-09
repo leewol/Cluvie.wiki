@@ -56,7 +56,7 @@
        - 다이렉트 메시지
 
 ##### 4. 프로젝트 구성
-- 와이어프레임 (whimsical, figma 등 링크 삽입): [Figma](https://www.figma.com/file/lBGeWRcJnkiAPIFfQIxaWM/3%EC%B0%A8%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?node-id=0%3A1)
+- 와이어프레임 (whimsical, figma 등 링크 삽입): [Figma](https://www.figma.com/file/lBGeWRcJnkiAPIFfQIxaWM/3%EC%B0%A8%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84_%EC%9E%91%EC%97%85%EC%9A%A9?node-id=0%3A1)
 - 스토리보드 및 유저 시나리오
 
 ##### 5. 프로젝트 평가 기준
