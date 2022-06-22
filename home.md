@@ -24,6 +24,10 @@
 
 - [06 16 (목) 오전 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team18/cluvie/-/wikis/06/16(%EB%AA%A9)-%EC%98%A4%EC%A0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
+- [06 18 (토) 오전 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team18/cluvie/-/wikis/06/18-(%ED%86%A0)-%EC%98%A4%EC%A0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+- [06 21 (화) 오전 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team18/cluvie/-/wikis/06/21-(%ED%99%94)-%EC%98%A4%EC%A0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
 - [06 22 (수) 오전 스크럼](https://kdt-gitlab.elice.io/ai_track/class_04/ai_project/team18/cluvie/-/wikis/06/22-(%EC%88%98)-%EC%98%A4%EC%A0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ## 오피스 아워
