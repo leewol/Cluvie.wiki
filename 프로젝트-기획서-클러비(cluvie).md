@@ -27,33 +27,28 @@
 - NER(개체명 인식): 검색 결과의 정확도 향상, 키워드 추출 및 인덱스 태깅
 - Korean Hate Speech Detection: 혐오글 탐지
 - 프론트엔드: React, Typescript, React-Query, EmotionJS
-- 백엔드: NodeJS,MySQL, Redis
+- 백엔드: NodeJS,MySQL
 
 ##### 3. 웹 서비스의 최종적인 메인 기능과 서브 기능 설명
 - 메인 기능
    1. 영화 모임 구성
        - 모임 생성
        - 모임 검색
-       - 채팅
        - 조회수, 찜하기
    2. 로그인, 회원가입
-       - 소셜 로그인
+
    3. 마이페이지
        - (가입 모임 없는 경우)모임 바로가기
        - 가입한 모임
        - 찜하기한 모임
+
 - 서브 기능
-   1. 자유게시판
-       - 게시판 CRUD
-   2. 영화 정보 제공
+   1. 영화 정보 제공
        - 영화 정보
        - 영화 검색
        - 영화 리뷰
-   3. 마이페이지
-       - 내가 쓴 리뷰
+   2. 마이페이지
        - 내가 쓴 게시글
-   4. 사용자 네트워크
-       - 다이렉트 메시지
 
 ##### 4. 프로젝트 구성
 - 와이어프레임 (whimsical, figma 등 링크 삽입): [Figma](https://www.figma.com/file/lBGeWRcJnkiAPIFfQIxaWM/3%EC%B0%A8%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84_%EC%9E%91%EC%97%85%EC%9A%A9?node-id=0%3A1)
